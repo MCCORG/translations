@@ -65,6 +65,6 @@ On the site, the English text is the key. If you change the English in the code,
 ### New language
 
 - App: copy `app/app_en.arb` to `app/app_<code>.arb`, set `@@locale` and translate everything. The app picks it up on its own, language menu included.
-- Site: copy `site/ui/en.json` to `site/ui/<code>.json` and translate it. It shows up in the language menu on its own.
+- Site: every language already has a file in `site/ui/`. An empty value means it is not translated yet, so fill those in. The language shows up in the site menu by itself once 80% is done. Until then the rest stays in English.
 
 The site picks the language from the browser. Search engines always get the English version.
