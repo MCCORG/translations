@@ -45,3 +45,34 @@ New text in the app: add the key to `app/app_en.arb` and to every other language
 2. Commit `translations` and push. Cloudflare builds and publishes it.
 
 The website picks the visitor's language from the browser, and the language menu in the top bar lists every language that has a file in `site/ui/`. Any text without a translation shows in English. Search engines always get the English pages.
+
+## Adding new text
+
+Write the English first, then add the same key to every language. A key that is missing in one language breaks the app check, so never add English alone.
+
+### In the app
+
+1. Here, in `app/app_en.arb`, add the key and the English text. Add an `@key` entry with a `description`, and `placeholders` when the text has `{name}` style values.
+2. Add the same key, translated, to the 15 other `app/app_*.arb` files.
+3. Merge it to `main`. The next night the app gets a pull request with the new key, already generated.
+4. In the app code, use it as `AppLocalizations.of(context)!.yourKey`.
+
+To use the key before that pull request arrives, run this in the app repository and commit `translations` and `lib/l10n` with your code:
+
+```
+git submodule update --remote translations
+flutter gen-l10n
+```
+
+### On the website
+
+1. In the component, call `const tx = useT();` and write the English as `tx("Your text")`. Values go in as `tx("{count} servers", { count })`.
+2. Here, add `"Your text": "Your text"` to `site/ui/en.json` and the translation to every other `site/ui/*.json`.
+3. Merge it to `main`. The next night the website gets a pull request. Until then the new text shows in English everywhere, so nothing breaks.
+
+The English text itself is the key. If you change the English in the code, change the key in every `site/ui` file too, or the translation stops showing.
+
+### A new language
+
+- App: copy `app/app_en.arb` to `app/app_<code>.arb`, set `@@locale` and translate every value. The app picks it up by itself, its language menu included.
+- Website: copy `site/ui/en.json` to `site/ui/<code>.json` and translate the values. It shows up in the language menu by itself once it is merged.
