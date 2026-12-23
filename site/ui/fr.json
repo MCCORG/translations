@@ -882,18 +882,12 @@
   "Switch to light theme": "Passer au thème clair",
   "Switch to dark theme": "Passer au thème sombre",
   "Help translate": "Aider à traduire",
-  "start from {file}": "commence à partir de {file}",
-  "Everything is translated.": "Tout est traduit.",
-  "Still in English:": "Encore en anglais :",
   "Help translate MCCompanion": "Aide à traduire MCCompanion",
   "See how far each language of the MCCompanion app and website is translated, and help with the rest.": "Vois où en est la traduction de chaque langue de l'appli et du site MCCompanion, et aide pour le reste.",
-  "The app and this website are in {count} languages. Some are not finished yet. Here you can see what is left.": "L'appli et ce site existent en {count} langues. Certaines ne sont pas encore terminées. Ici, tu vois ce qu'il reste.",
   "Could not load the translations. Try again in a moment.": "Impossible de charger les traductions. Réessaie dans un instant.",
-  "How to help": "Comment aider",
-  "Open the file for your language on GitHub and edit it. GitHub makes a copy for you.": "Ouvre le fichier de ta langue sur GitHub et modifie-le. GitHub fait une copie pour toi.",
-  "Only change the text after the colon. Leave the keys and things like {name} as they are.": "Ne change que le texte après les deux-points. Laisse les clés et les éléments comme {name} tels quels.",
-  "Send it as a pull request. We read it, and it is in the app and on the site soon after.": "Envoie-le en pull request. Nous le relisons, et il arrive peu après dans l'appli et sur le site.",
   "Translations on GitHub": "Traductions sur GitHub",
   "Spotted a wrong translation and don't want to use GitHub?": "Tu as vu une erreur de traduction et tu ne veux pas passer par GitHub ?",
-  "Tell us here": "Dis-le-nous ici"
+  "Tell us here": "Dis-le-nous ici",
+  "Complete": "Terminé",
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "Choisis ta langue. Le fichier s'ouvre sur GitHub, où tu peux le modifier et nous l'envoyer."
 }

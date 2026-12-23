@@ -882,18 +882,12 @@
   "Switch to light theme": "Cambiar al tema claro",
   "Switch to dark theme": "Cambiar al tema oscuro",
   "Help translate": "Ayuda a traducir",
-  "start from {file}": "empieza desde {file}",
-  "Everything is translated.": "Todo está traducido.",
-  "Still in English:": "Todavía en inglés:",
   "Help translate MCCompanion": "Ayuda a traducir MCCompanion",
   "See how far each language of the MCCompanion app and website is translated, and help with the rest.": "Mira cuánto está traducido cada idioma de la app y la web de MCCompanion, y ayuda con el resto.",
-  "The app and this website are in {count} languages. Some are not finished yet. Here you can see what is left.": "La app y esta web están en {count} idiomas. Algunos aún no están terminados. Aquí ves lo que falta.",
   "Could not load the translations. Try again in a moment.": "No se pudieron cargar las traducciones. Inténtalo de nuevo en un momento.",
-  "How to help": "Cómo ayudar",
-  "Open the file for your language on GitHub and edit it. GitHub makes a copy for you.": "Abre el archivo de tu idioma en GitHub y edítalo. GitHub te hace una copia.",
-  "Only change the text after the colon. Leave the keys and things like {name} as they are.": "Cambia solo el texto después de los dos puntos. Deja las claves y cosas como {name} tal cual.",
-  "Send it as a pull request. We read it, and it is in the app and on the site soon after.": "Envíalo como pull request. Lo revisamos y poco después está en la app y en la web.",
   "Translations on GitHub": "Traducciones en GitHub",
   "Spotted a wrong translation and don't want to use GitHub?": "¿Viste una traducción mal y no quieres usar GitHub?",
-  "Tell us here": "Cuéntanoslo aquí"
+  "Tell us here": "Cuéntanoslo aquí",
+  "Complete": "Completo",
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "Elige tu idioma. Se abre el archivo en GitHub, donde puedes editarlo y enviárnoslo."
 }

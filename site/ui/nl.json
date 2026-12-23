@@ -882,18 +882,12 @@
   "Switch to light theme": "Naar licht thema",
   "Switch to dark theme": "Naar donker thema",
   "Help translate": "Help vertalen",
-  "start from {file}": "begin vanaf {file}",
-  "Everything is translated.": "Alles is vertaald.",
-  "Still in English:": "Nog in het Engels:",
   "Help translate MCCompanion": "Help MCCompanion vertalen",
   "See how far each language of the MCCompanion app and website is translated, and help with the rest.": "Bekijk per taal hoe ver de MCCompanion-app en -website vertaald zijn, en help met de rest.",
-  "The app and this website are in {count} languages. Some are not finished yet. Here you can see what is left.": "De app en deze website zijn er in {count} talen. Sommige zijn nog niet af. Hier zie je wat er nog ontbreekt.",
   "Could not load the translations. Try again in a moment.": "Kon de vertalingen niet laden. Probeer het zo opnieuw.",
-  "How to help": "Zo help je mee",
-  "Open the file for your language on GitHub and edit it. GitHub makes a copy for you.": "Open het bestand van je taal op GitHub en pas het aan. GitHub maakt zelf een kopie voor je.",
-  "Only change the text after the colon. Leave the keys and things like {name} as they are.": "Pas alleen de tekst na de dubbele punt aan. Laat de sleutels en dingen als {name} zoals ze zijn.",
-  "Send it as a pull request. We read it, and it is in the app and on the site soon after.": "Stuur het in als pull request. Wij lezen het na, en kort daarna staat het in de app en op de site.",
   "Translations on GitHub": "Vertalingen op GitHub",
   "Spotted a wrong translation and don't want to use GitHub?": "Een foute vertaling gezien en geen zin in GitHub?",
-  "Tell us here": "Laat het ons hier weten"
+  "Tell us here": "Laat het ons hier weten",
+  "Complete": "Klaar",
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "Kies je taal. Je komt dan bij het bestand op GitHub, waar je het kunt aanpassen en naar ons kunt sturen."
 }

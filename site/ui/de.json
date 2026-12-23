@@ -882,18 +882,12 @@
   "Switch to light theme": "Zum hellen Design wechseln",
   "Switch to dark theme": "Zum dunklen Design wechseln",
   "Help translate": "Beim Übersetzen helfen",
-  "start from {file}": "starte mit {file}",
-  "Everything is translated.": "Alles ist übersetzt.",
-  "Still in English:": "Noch auf Englisch:",
   "Help translate MCCompanion": "Hilf, MCCompanion zu übersetzen",
   "See how far each language of the MCCompanion app and website is translated, and help with the rest.": "Sieh dir an, wie weit jede Sprache der MCCompanion-App und -Website übersetzt ist, und hilf beim Rest.",
-  "The app and this website are in {count} languages. Some are not finished yet. Here you can see what is left.": "Die App und diese Website gibt es in {count} Sprachen. Manche sind noch nicht fertig. Hier siehst du, was noch fehlt.",
   "Could not load the translations. Try again in a moment.": "Die Übersetzungen konnten nicht geladen werden. Versuch es gleich noch mal.",
-  "How to help": "So hilfst du mit",
-  "Open the file for your language on GitHub and edit it. GitHub makes a copy for you.": "Öffne die Datei deiner Sprache auf GitHub und bearbeite sie. GitHub legt dafür selbst eine Kopie an.",
-  "Only change the text after the colon. Leave the keys and things like {name} as they are.": "Ändere nur den Text nach dem Doppelpunkt. Lass die Schlüssel und Dinge wie {name} so, wie sie sind.",
-  "Send it as a pull request. We read it, and it is in the app and on the site soon after.": "Schick es als Pull Request. Wir lesen es durch, und kurz danach ist es in der App und auf der Website.",
   "Translations on GitHub": "Übersetzungen auf GitHub",
   "Spotted a wrong translation and don't want to use GitHub?": "Eine falsche Übersetzung gesehen und keine Lust auf GitHub?",
-  "Tell us here": "Sag uns hier Bescheid"
+  "Tell us here": "Sag uns hier Bescheid",
+  "Complete": "Fertig",
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "Wähl deine Sprache. Dann öffnet sich die Datei auf GitHub, wo du sie bearbeiten und uns schicken kannst."
 }
