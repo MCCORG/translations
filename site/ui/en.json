@@ -880,5 +880,20 @@
   "Switch to light": "Switch to light",
   "Switch to dark": "Switch to dark",
   "Switch to light theme": "Switch to light theme",
-  "Switch to dark theme": "Switch to dark theme"
+  "Switch to dark theme": "Switch to dark theme",
+  "Help translate": "Help translate",
+  "start from {file}": "start from {file}",
+  "Everything is translated.": "Everything is translated.",
+  "Still in English:": "Still in English:",
+  "Help translate MCCompanion": "Help translate MCCompanion",
+  "See how far each language of the MCCompanion app and website is translated, and help with the rest.": "See how far each language of the MCCompanion app and website is translated, and help with the rest.",
+  "The app and this website are in {count} languages. Some are not finished yet. Here you can see what is left.": "The app and this website are in {count} languages. Some are not finished yet. Here you can see what is left.",
+  "Could not load the translations. Try again in a moment.": "Could not load the translations. Try again in a moment.",
+  "How to help": "How to help",
+  "Open the file for your language on GitHub and edit it. GitHub makes a copy for you.": "Open the file for your language on GitHub and edit it. GitHub makes a copy for you.",
+  "Only change the text after the colon. Leave the keys and things like {name} as they are.": "Only change the text after the colon. Leave the keys and things like {name} as they are.",
+  "Send it as a pull request. We read it, and it is in the app and on the site soon after.": "Send it as a pull request. We read it, and it is in the app and on the site soon after.",
+  "Translations on GitHub": "Translations on GitHub",
+  "Spotted a wrong translation and don't want to use GitHub?": "Spotted a wrong translation and don't want to use GitHub?",
+  "Tell us here": "Tell us here"
 }
