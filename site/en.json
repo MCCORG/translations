@@ -1,0 +1,109 @@
+{
+  "language": "English",
+  "hreflang": "en",
+  "slugs": {
+    "playstation": "join-minecraft-server-playstation",
+    "xbox": "join-minecraft-server-xbox",
+    "switch": "join-minecraft-server-switch"
+  },
+  "english": "Read in English",
+  "home": {
+    "title": "MCCompanion: join any Minecraft server on PS4, PS5, Xbox and Switch",
+    "description": "Join any Minecraft server from your console, not just the featured ones. Free, no PC needed, works with the app on your phone.",
+    "heading": "Join any Minecraft server from your console",
+    "lead": "On PlayStation, Xbox and Switch, Minecraft only lets you join a handful of featured servers. There is no Add Server button. MCCompanion fixes that: the app on your phone makes the server you pick show up on your console as a LAN game.",
+    "cta": "Download free",
+    "listCta": "Browse servers",
+    "howTitle": "How it works",
+    "how": [
+      [
+        "Install the app",
+        "MCCompanion is free for iPhone, Android, Windows, macOS and Linux."
+      ],
+      [
+        "Pick a server",
+        "From our list with player counts we measure ourselves, or type the address yourself."
+      ],
+      [
+        "Join from your console",
+        "Open Minecraft, go to Play → Worlds and select the MCCompanion LAN game."
+      ]
+    ],
+    "guidesTitle": "Guides per console",
+    "featuresTitle": "Also in the app",
+    "features": [
+      [
+        "Server list",
+        "Java and Bedrock servers, with players online, averages and uptime measured every few minutes."
+      ],
+      [
+        "Server tracker",
+        "Follow your servers and get a notice when they go online or offline."
+      ],
+      [
+        "Player lookup",
+        "Look up any Minecraft player by name or gamertag."
+      ]
+    ]
+  },
+  "guide": {
+    "title": "How to join a Minecraft server on {name}",
+    "description": "How to join any Minecraft server on {name}, not just the featured ones. Free, no PC needed, works with the app on your phone.",
+    "intro": [
+      "On {short}, Minecraft only lets you join the featured servers in the Servers tab. There is no **Add Server** button, so you can't type in an IP address yourself.",
+      "MCCompanion fixes that. The app on your phone makes the server you pick show up on your {short} as a **LAN game**, and you join it from the Worlds tab like any other game. It's free and you don't need a PC."
+    ],
+    "needTitle": "What you need",
+    "need": [
+      "{req}",
+      "**{sub}**, {subWhy}",
+      "A phone, tablet or computer with MCCompanion",
+      "Your {short} and your phone on **the same Wi-Fi**"
+    ],
+    "stepsTitle": "Steps",
+    "steps": [
+      "**Install MCCompanion** on your phone, tablet or computer and open it.",
+      "**Pick a server** from the [{listLabel}]({list}), or enter the address and port yourself. Bedrock servers use port **19132** by default.",
+      "**Tap Start Broadcasting.** The app now shows **Waiting for your console**. Leave it open.",
+      "**Open Minecraft on your {short}** and go to **Play → Worlds**.",
+      "**Select the LAN game** named MCCompanion. It can take 10 to 15 seconds to appear. Your {short} connects to the server you picked.",
+      "**Tap Stop** in the app when you're done playing."
+    ],
+    "helpTitle": "Not showing up on your {short}?",
+    "help": [
+      "**Same network.** Your {short} and your phone must be on the same Wi-Fi. A guest network usually blocks this.",
+      "**Wired {short}?** That's fine, as long as the cable goes into the same router your phone's Wi-Fi comes from.",
+      "**Keep the app open.** Some phones stop the broadcast when the app goes to the background or the battery is low.",
+      "**{sub}.** Without it, your {short} won't connect to online servers.",
+      "**Bedrock server.** The server has to accept Bedrock players. Java-only servers won't work."
+    ],
+    "otherTitle": "Other consoles",
+    "download": "Download MCCompanion free"
+  },
+  "consoles": {
+    "playstation": {
+      "name": "PS4 and PS5",
+      "short": "PlayStation",
+      "sub": "PlayStation Plus",
+      "subWhy": "which Sony requires to play on online servers",
+      "listLabel": "PS5 and PS4 server list",
+      "req": "A PS4 or PS5 with Minecraft (Bedrock, the normal PlayStation version)"
+    },
+    "xbox": {
+      "name": "Xbox",
+      "short": "Xbox",
+      "sub": "Xbox Game Pass Essential, Premium or Ultimate",
+      "subWhy": "which Microsoft requires to play on online servers",
+      "listLabel": "Xbox server list",
+      "req": "An Xbox One or Xbox Series X|S with Minecraft"
+    },
+    "switch": {
+      "name": "Nintendo Switch",
+      "short": "Switch",
+      "sub": "Nintendo Switch Online",
+      "subWhy": "which Nintendo requires to play on online servers",
+      "listLabel": "Switch server list",
+      "req": "A Nintendo Switch with Minecraft"
+    }
+  }
+}

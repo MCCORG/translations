@@ -1,0 +1,109 @@
+{
+  "language": "Español",
+  "hreflang": "es",
+  "slugs": {
+    "playstation": "servidor-minecraft-ps4-ps5",
+    "xbox": "servidor-minecraft-xbox",
+    "switch": "servidor-minecraft-switch"
+  },
+  "english": "Leer en inglés",
+  "home": {
+    "title": "MCCompanion: entra a cualquier servidor de Minecraft en PS4, PS5, Xbox y Switch",
+    "description": "Entra a cualquier servidor de Minecraft desde tu consola, no solo a los destacados. Gratis, sin PC, funciona con la app en tu móvil.",
+    "heading": "Entra a cualquier servidor de Minecraft desde tu consola",
+    "lead": "En PlayStation, Xbox y Switch, Minecraft solo te deja entrar a unos pocos servidores destacados. No hay botón de Añadir servidor. MCCompanion lo soluciona: la app en tu móvil hace que el servidor que elijas aparezca en tu consola como una partida LAN.",
+    "cta": "Descargar gratis",
+    "listCta": "Ver servidores",
+    "howTitle": "Cómo funciona",
+    "how": [
+      [
+        "Instala la app",
+        "MCCompanion es gratis para iPhone, Android, Windows, macOS y Linux."
+      ],
+      [
+        "Elige un servidor",
+        "De nuestra lista con jugadores que medimos nosotros, o escribe la dirección tú mismo."
+      ],
+      [
+        "Entra desde la consola",
+        "Abre Minecraft, ve a Jugar → Mundos y selecciona la partida LAN de MCCompanion."
+      ]
+    ],
+    "guidesTitle": "Guías por consola",
+    "featuresTitle": "También en la app",
+    "features": [
+      [
+        "Lista de servidores",
+        "Servidores Java y Bedrock, con jugadores online, media y uptime medidos cada pocos minutos."
+      ],
+      [
+        "Seguimiento de servidores",
+        "Sigue tus servidores y recibe un aviso cuando se conectan o se caen."
+      ],
+      [
+        "Búsqueda de jugadores",
+        "Busca a cualquier jugador de Minecraft por nombre o gamertag."
+      ]
+    ]
+  },
+  "guide": {
+    "title": "Cómo entrar a un servidor de Minecraft en {name}",
+    "description": "Cómo entrar a cualquier servidor de Minecraft en {name}, no solo a los destacados. Gratis, sin PC, funciona con la app en tu móvil.",
+    "intro": [
+      "En {short}, Minecraft solo te deja entrar a los servidores destacados de la pestaña Servidores. No hay botón de **Añadir servidor**, así que no puedes escribir una IP.",
+      "MCCompanion lo soluciona. La app en tu móvil hace que el servidor que elijas aparezca en tu {short} como una **partida LAN**, y entras desde la pestaña Mundos como en cualquier otra partida. Es gratis y no necesitas PC."
+    ],
+    "needTitle": "Qué necesitas",
+    "need": [
+      "{req}",
+      "**{sub}**, {subWhy}",
+      "Un móvil, tablet u ordenador con MCCompanion",
+      "Tu {short} y tu móvil en **la misma red Wi-Fi**"
+    ],
+    "stepsTitle": "Paso a paso",
+    "steps": [
+      "**Instala MCCompanion** en tu móvil, tablet u ordenador y ábrelo.",
+      "**Elige un servidor** de la [{listLabel}]({list}), o escribe la dirección y el puerto. Los servidores Bedrock usan el puerto **19132** por defecto.",
+      "**Pulsa Start Broadcasting.** La app muestra **Waiting for your console**. Déjala abierta.",
+      "**Abre Minecraft en tu {short}** y ve a **Jugar → Mundos**.",
+      "**Selecciona la partida LAN** llamada MCCompanion. Puede tardar de 10 a 15 segundos en aparecer. Tu {short} se conecta al servidor que elegiste.",
+      "**Pulsa Stop** en la app cuando termines de jugar."
+    ],
+    "helpTitle": "¿No aparece en tu {short}?",
+    "help": [
+      "**Misma red.** Tu {short} y tu móvil tienen que estar en el mismo Wi-Fi. Una red de invitados suele bloquearlo.",
+      "**¿{short} por cable?** No pasa nada, siempre que el cable vaya al mismo router del Wi-Fi de tu móvil.",
+      "**Deja la app abierta.** Algunos móviles paran la emisión cuando la app pasa a segundo plano o la batería está baja.",
+      "**{sub}.** Sin esto, tu {short} no se conecta a servidores online.",
+      "**Servidor Bedrock.** El servidor tiene que aceptar jugadores Bedrock. Los servidores solo Java no funcionan."
+    ],
+    "otherTitle": "Otras consolas",
+    "download": "Descargar MCCompanion gratis"
+  },
+  "consoles": {
+    "playstation": {
+      "name": "PS4 y PS5",
+      "short": "PlayStation",
+      "sub": "PlayStation Plus",
+      "subWhy": "que Sony exige para jugar en servidores online",
+      "listLabel": "lista de servidores para PS5 y PS4",
+      "req": "Una PS4 o PS5 con Minecraft (Bedrock, la versión normal de PlayStation)"
+    },
+    "xbox": {
+      "name": "Xbox",
+      "short": "Xbox",
+      "sub": "Xbox Game Pass Essential, Premium o Ultimate",
+      "subWhy": "que Microsoft exige para jugar en servidores online",
+      "listLabel": "lista de servidores para Xbox",
+      "req": "Una Xbox One o Xbox Series X|S con Minecraft"
+    },
+    "switch": {
+      "name": "Nintendo Switch",
+      "short": "Switch",
+      "sub": "Nintendo Switch Online",
+      "subWhy": "que Nintendo exige para jugar en servidores online",
+      "listLabel": "lista de servidores para Switch",
+      "req": "Una Nintendo Switch con Minecraft"
+    }
+  }
+}
