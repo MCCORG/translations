@@ -712,6 +712,7 @@
   "supportInboxShared": "Gedeeld met alle admins",
   "supportInboxEmpty": "Nog geen supportgesprekken",
   "supportReplyingAs": "Je antwoordt als MCCompanion Support",
+  "localServerAddress": "Dit is een lokaal adres. MCCompanion kan je alleen verbinden met servers die bereikbaar zijn via het internet.",
   "relayBlocked": "Je IP of account is geblokkeerd door MCCompanion. Denk je dat dit een vergissing is, kom dan naar onze Discord.",
   "relayBlockedWithReason": "Je IP of account is geblokkeerd door MCCompanion.\nReden: {reason}\nDenk je dat dit een vergissing is, kom dan naar onze Discord.",
   "relayConfigFailed": "Kon de relay niet instellen (status {code}). Probeer een andere relay of kom naar onze Discord.",

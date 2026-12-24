@@ -1123,6 +1123,7 @@
   "supportInboxShared": "全体管理员共享",
   "supportInboxEmpty": "还没有支持对话",
   "supportReplyingAs": "你正以 MCCompanion Support 身份回复",
+  "localServerAddress": "这是本地地址。MCCompanion 只能将你连接到可从互联网访问的服务器。",
   "relayBlocked": "你的 IP 或账号已被 MCCompanion 封禁。如果你认为这是误判，来我们的 Discord 找我们。",
   "relayBlockedWithReason": "你的 IP 或账号已被 MCCompanion 封禁。\n原因：{reason}\n如果你认为这是误判，来我们的 Discord 找我们。",
   "relayConfigFailed": "无法配置中继（状态 {code}）。换一个中继，或来我们的 Discord。",

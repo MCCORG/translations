@@ -1123,6 +1123,7 @@
   "supportInboxShared": "Доступно всем админам",
   "supportInboxEmpty": "Обращений в поддержку пока нет",
   "supportReplyingAs": "Вы отвечаете как MCCompanion Support",
+  "localServerAddress": "Это локальный адрес. MCCompanion может подключать только к серверам, доступным из интернета.",
   "relayBlocked": "Ваш IP или аккаунт заблокирован MCCompanion. Если это ошибка, загляните в наш Discord.",
   "relayBlockedWithReason": "Ваш IP или аккаунт заблокирован MCCompanion.\nПричина: {reason}\nЕсли это ошибка, загляните в наш Discord.",
   "relayConfigFailed": "Не удалось настроить релей (статус {code}). Попробуйте другой релей или загляните в наш Discord.",

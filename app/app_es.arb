@@ -1123,6 +1123,7 @@
   "supportInboxShared": "Compartido con todos los admins",
   "supportInboxEmpty": "Aún no hay chats de soporte",
   "supportReplyingAs": "Respondes como MCCompanion Support",
+  "localServerAddress": "Esta es una dirección local. MCCompanion solo puede conectarte a servidores accesibles desde internet.",
   "relayBlocked": "Tu IP o tu cuenta está bloqueada por MCCompanion. Si crees que es un error, únete a nuestro Discord.",
   "relayBlockedWithReason": "Tu IP o tu cuenta está bloqueada por MCCompanion.\nMotivo: {reason}\nSi crees que es un error, únete a nuestro Discord.",
   "relayConfigFailed": "No se pudo configurar el relay (estado {code}). Prueba con otro relay o únete a nuestro Discord.",

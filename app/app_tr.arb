@@ -1123,6 +1123,7 @@
   "supportInboxShared": "Tüm yöneticilerle paylaşılır",
   "supportInboxEmpty": "Henüz destek sohbeti yok",
   "supportReplyingAs": "MCCompanion Support olarak yanıtlıyorsun",
+  "localServerAddress": "Bu yerel bir adres. MCCompanion seni yalnızca internetten erişilebilen sunuculara bağlayabilir.",
   "relayBlocked": "IP adresin veya hesabın MCCompanion tarafından engellendi. Bunun bir hata olduğunu düşünüyorsan Discord'umuza katıl.",
   "relayBlockedWithReason": "IP adresin veya hesabın MCCompanion tarafından engellendi.\nSebep: {reason}\nBunun bir hata olduğunu düşünüyorsan Discord'umuza katıl.",
   "relayConfigFailed": "Relay kurulamadı (durum {code}). Başka bir relay dene ya da Discord'umuza katıl.",

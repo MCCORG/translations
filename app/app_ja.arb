@@ -1123,6 +1123,7 @@
   "supportInboxShared": "管理者全員で共有",
   "supportInboxEmpty": "サポートのやり取りはまだありません",
   "supportReplyingAs": "MCCompanion Support として返信中",
+  "localServerAddress": "これはローカルアドレスです。MCCompanion はインターネットから到達できるサーバーにのみ接続できます。",
   "relayBlocked": "あなたの IP またはアカウントは MCCompanion によりブロックされています。心当たりがなければ Discord までお越しください。",
   "relayBlockedWithReason": "あなたの IP またはアカウントは MCCompanion によりブロックされています。\n理由: {reason}\n心当たりがなければ Discord までお越しください。",
   "relayConfigFailed": "リレーを設定できませんでした（ステータス {code}）。別のリレーを試すか、Discord までお越しください。",

@@ -1676,6 +1676,7 @@
   "supportInboxShared": "Shared with all admins",
   "supportInboxEmpty": "No support chats yet",
   "supportReplyingAs": "Replying as MCCompanion Support",
+  "localServerAddress": "This is a local address. MCCompanion can only connect you to servers that are reachable from the internet.",
   "relayBlocked": "Your IP or account is blocked by MCCompanion. If you think this is a mistake, join our Discord.",
   "relayBlockedWithReason": "Your IP or account is blocked by MCCompanion.\nReason: {reason}\nIf you think this is a mistake, join our Discord.",
   "@relayBlockedWithReason": {

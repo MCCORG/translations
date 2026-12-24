@@ -1123,6 +1123,7 @@
   "supportInboxShared": "متاح لجميع المشرفين",
   "supportInboxEmpty": "لا توجد محادثات دعم بعد",
   "supportReplyingAs": "أنت ترد باسم MCCompanion Support",
+  "localServerAddress": "هذا عنوان محلي. يمكن لـ MCCompanion توصيلك فقط بالخوادم التي يمكن الوصول إليها عبر الإنترنت.",
   "relayBlocked": "تم حظر عنوان IP أو حسابك من MCCompanion. إذا كنت تظن أن هذا خطأ، انضم إلى Discord الخاص بنا.",
   "relayBlockedWithReason": "تم حظر عنوان IP أو حسابك من MCCompanion.\nالسبب: {reason}\nإذا كنت تظن أن هذا خطأ، انضم إلى Discord الخاص بنا.",
   "relayConfigFailed": "تعذر إعداد الريلاي (الحالة {code}). جرب ريلاي آخر أو انضم إلى Discord الخاص بنا.",

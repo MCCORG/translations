@@ -1123,6 +1123,7 @@
   "supportInboxShared": "সব অ্যাডমিনের সঙ্গে শেয়ার করা",
   "supportInboxEmpty": "এখনও কোনও সাপোর্ট চ্যাট নেই",
   "supportReplyingAs": "আপনি MCCompanion Support হিসেবে উত্তর দিচ্ছেন",
+  "localServerAddress": "এটি একটি স্থানীয় ঠিকানা। MCCompanion আপনাকে শুধু ইন্টারনেট থেকে পৌঁছানো যায় এমন সার্ভারে সংযুক্ত করতে পারে।",
   "relayBlocked": "আপনার IP বা অ্যাকাউন্ট MCCompanion ব্লক করেছে। ভুল হয়েছে মনে হলে আমাদের Discord-এ আসুন।",
   "relayBlockedWithReason": "আপনার IP বা অ্যাকাউন্ট MCCompanion ব্লক করেছে।\nকারণ: {reason}\nভুল হয়েছে মনে হলে আমাদের Discord-এ আসুন।",
   "relayConfigFailed": "রিলে সেট করা যায়নি (স্ট্যাটাস {code})। অন্য রিলে চেষ্টা করুন বা আমাদের Discord-এ আসুন।",

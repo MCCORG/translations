@@ -1120,6 +1120,7 @@
   "supportInboxShared": "Dibagikan ke semua admin",
   "supportInboxEmpty": "Belum ada obrolan dukungan",
   "supportReplyingAs": "Kamu membalas sebagai MCCompanion Support",
+  "localServerAddress": "Ini adalah alamat lokal. MCCompanion hanya bisa menghubungkanmu ke server yang dapat dijangkau dari internet.",
   "relayBlocked": "IP atau akunmu diblokir oleh MCCompanion. Kalau menurutmu ini keliru, gabung ke Discord kami.",
   "relayBlockedWithReason": "IP atau akunmu diblokir oleh MCCompanion.\nAlasan: {reason}\nKalau menurutmu ini keliru, gabung ke Discord kami.",
   "relayConfigFailed": "Tidak bisa menyiapkan relay (status {code}). Coba relay lain atau gabung ke Discord kami.",

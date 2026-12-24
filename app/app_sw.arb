@@ -1120,6 +1120,7 @@
   "supportInboxShared": "Inashirikiwa na wasimamizi wote",
   "supportInboxEmpty": "Bado hakuna mazungumzo ya usaidizi",
   "supportReplyingAs": "Unajibu kama MCCompanion Support",
+  "localServerAddress": "Hii ni anwani ya ndani. MCCompanion inaweza kukuunganisha tu na seva zinazofikiwa kupitia intaneti.",
   "relayBlocked": "IP au akaunti yako imezuiwa na MCCompanion. Kama unadhani ni kosa, jiunge na Discord yetu.",
   "relayBlockedWithReason": "IP au akaunti yako imezuiwa na MCCompanion.\nSababu: {reason}\nKama unadhani ni kosa, jiunge na Discord yetu.",
   "relayConfigFailed": "Imeshindwa kusanidi relay (hali {code}). Jaribu relay nyingine au jiunge na Discord yetu.",
