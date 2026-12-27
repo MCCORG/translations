@@ -835,6 +835,9 @@
   "@usernameTaken": {
     "description": "usernameTaken"
   },
+  "usernameAvailable": "This username is available",
+  "usernameReserved": "This username is reserved. Choose another one.",
+  "termsRequired": "Tick the box to accept the terms and the privacy policy first.",
   "noConnectionError": "No connection. Check your internet and try again.",
   "@noConnectionError": {
     "description": "noConnectionError"
