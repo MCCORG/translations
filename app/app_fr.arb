@@ -1195,7 +1195,7 @@
   "serverListEditionAny": "Java et Bedrock",
   "serverListEditionJava": "Java uniquement",
   "serverListEditionBedrock": "Bedrock uniquement",
-  "serverListSortVotes": "Plus de votes",
+  "serverListSortVotes": "Recommandés",
   "serverListSortPlayers": "Plus de joueurs",
   "serverListSortPeak": "Pic le plus élevé",
   "serverListSortNewest": "Plus récents",

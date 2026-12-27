@@ -1195,7 +1195,7 @@
   "serverListEditionAny": "Java und Bedrock",
   "serverListEditionJava": "Nur Java",
   "serverListEditionBedrock": "Nur Bedrock",
-  "serverListSortVotes": "Meiste Stimmen",
+  "serverListSortVotes": "Empfohlen",
   "serverListSortPlayers": "Meiste Spieler",
   "serverListSortPeak": "Höchster Rekord",
   "serverListSortNewest": "Neueste",

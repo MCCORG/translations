@@ -1195,7 +1195,7 @@
   "serverListEditionAny": "Java ve Bedrock",
   "serverListEditionJava": "Yalnızca Java",
   "serverListEditionBedrock": "Yalnızca Bedrock",
-  "serverListSortVotes": "En çok oy",
+  "serverListSortVotes": "Önerilen",
   "serverListSortPlayers": "En çok oyuncu",
   "serverListSortPeak": "En yüksek zirve",
   "serverListSortNewest": "En yeni",

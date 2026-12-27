@@ -1192,7 +1192,7 @@
   "serverListEditionAny": "Java dan Bedrock",
   "serverListEditionJava": "Hanya Java",
   "serverListEditionBedrock": "Hanya Bedrock",
-  "serverListSortVotes": "Vote terbanyak",
+  "serverListSortVotes": "Direkomendasikan",
   "serverListSortPlayers": "Pemain terbanyak",
   "serverListSortPeak": "Puncak tertinggi",
   "serverListSortNewest": "Terbaru",

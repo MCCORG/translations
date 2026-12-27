@@ -1195,7 +1195,7 @@
   "serverListEditionAny": "Java 和 Bedrock",
   "serverListEditionJava": "仅 Java",
   "serverListEditionBedrock": "仅 Bedrock",
-  "serverListSortVotes": "投票最多",
+  "serverListSortVotes": "推荐",
   "serverListSortPlayers": "玩家最多",
   "serverListSortPeak": "峰值最高",
   "serverListSortNewest": "最新",

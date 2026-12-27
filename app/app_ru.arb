@@ -1195,7 +1195,7 @@
   "serverListEditionAny": "Java и Bedrock",
   "serverListEditionJava": "Только Java",
   "serverListEditionBedrock": "Только Bedrock",
-  "serverListSortVotes": "Больше всего голосов",
+  "serverListSortVotes": "Рекомендуемые",
   "serverListSortPlayers": "Больше всего игроков",
   "serverListSortPeak": "Наибольший пик",
   "serverListSortNewest": "Новые",

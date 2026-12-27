@@ -1195,7 +1195,7 @@
   "serverListEditionAny": "Java और Bedrock",
   "serverListEditionJava": "केवल Java",
   "serverListEditionBedrock": "केवल Bedrock",
-  "serverListSortVotes": "सबसे ज़्यादा वोट",
+  "serverListSortVotes": "अनुशंसित",
   "serverListSortPlayers": "सबसे ज़्यादा खिलाड़ी",
   "serverListSortPeak": "सबसे ऊँचा शिखर",
   "serverListSortNewest": "सबसे नए",

@@ -1195,7 +1195,7 @@
   "serverListEditionAny": "JavaとBedrock",
   "serverListEditionJava": "Javaのみ",
   "serverListEditionBedrock": "Bedrockのみ",
-  "serverListSortVotes": "投票数順",
+  "serverListSortVotes": "おすすめ",
   "serverListSortPlayers": "プレイヤー数順",
   "serverListSortPeak": "最高記録順",
   "serverListSortNewest": "新着順",
