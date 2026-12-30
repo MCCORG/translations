@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "",
   "Tell us here": "",
   "Complete": "",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": ""
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "",
+  "Database": "ডাটাবেস",
+  "Resource packs": "রিসোর্স প্যাক",
+  "App and website": "অ্যাপ ও ওয়েবসাইট",
+  "Server list and pinging": "সার্ভার তালিকা ও পিং",
+  "Joining from console": "কনসোল থেকে যোগ দেওয়া",
+  "{value}% uptime": "{value}% আপটাইম",
+  "{hours} hours ago: {status}": "{hours} ঘণ্টা আগে: {status}",
+  "Checked from outside every 2 minutes": "প্রতি ২ মিনিটে বাইরে থেকে পরীক্ষা করা হয়"
 }

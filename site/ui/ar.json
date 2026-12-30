@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "",
   "Tell us here": "",
   "Complete": "",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": ""
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "",
+  "Database": "قاعدة البيانات",
+  "Resource packs": "حزم الموارد",
+  "App and website": "التطبيق والموقع",
+  "Server list and pinging": "قائمة الخوادم والفحص",
+  "Joining from console": "الانضمام من الكونسول",
+  "{value}% uptime": "نسبة التشغيل {value}%",
+  "{hours} hours ago: {status}": "قبل {hours} ساعة: {status}",
+  "Checked from outside every 2 minutes": "يُفحص من الخارج كل دقيقتين"
 }

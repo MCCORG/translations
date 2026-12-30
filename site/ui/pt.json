@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "Viu uma tradução errada e não quer usar o GitHub?",
   "Tell us here": "Conte para a gente aqui",
   "Complete": "Completo",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "Escolha seu idioma. O arquivo abre no GitHub, onde você pode editar e mandar para a gente."
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "Escolha seu idioma. O arquivo abre no GitHub, onde você pode editar e mandar para a gente.",
+  "Database": "Banco de dados",
+  "Resource packs": "Pacotes de recursos",
+  "App and website": "App e site",
+  "Server list and pinging": "Lista de servidores e ping",
+  "Joining from console": "Entrar pelo console",
+  "{value}% uptime": "{value}% de disponibilidade",
+  "{hours} hours ago: {status}": "há {hours} horas: {status}",
+  "Checked from outside every 2 minutes": "Verificado de fora a cada 2 minutos"
 }

@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "Een foute vertaling gezien en geen zin in GitHub?",
   "Tell us here": "Laat het ons hier weten",
   "Complete": "Klaar",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "Kies je taal. Je komt dan bij het bestand op GitHub, waar je het kunt aanpassen en naar ons kunt sturen."
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "Kies je taal. Je komt dan bij het bestand op GitHub, waar je het kunt aanpassen en naar ons kunt sturen.",
+  "Database": "Database",
+  "Resource packs": "Resourcepacks",
+  "App and website": "App en website",
+  "Server list and pinging": "Serverlijst en pingen",
+  "Joining from console": "Joinen vanaf console",
+  "{value}% uptime": "{value}% online",
+  "{hours} hours ago: {status}": "{hours} uur geleden: {status}",
+  "Checked from outside every 2 minutes": "Elke 2 minuten van buitenaf gecontroleerd"
 }

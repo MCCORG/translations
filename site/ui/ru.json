@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "",
   "Tell us here": "",
   "Complete": "",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": ""
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "",
+  "Database": "База данных",
+  "Resource packs": "Наборы ресурсов",
+  "App and website": "Приложение и сайт",
+  "Server list and pinging": "Список серверов и пинг",
+  "Joining from console": "Вход с консоли",
+  "{value}% uptime": "Доступность {value}%",
+  "{hours} hours ago: {status}": "{hours} ч назад: {status}",
+  "Checked from outside every 2 minutes": "Проверка снаружи каждые 2 минуты"
 }

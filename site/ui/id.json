@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "",
   "Tell us here": "",
   "Complete": "",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": ""
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "",
+  "Database": "Basis data",
+  "Resource packs": "Paket sumber daya",
+  "App and website": "Aplikasi dan situs web",
+  "Server list and pinging": "Daftar server dan ping",
+  "Joining from console": "Bergabung dari konsol",
+  "{value}% uptime": "Waktu aktif {value}%",
+  "{hours} hours ago: {status}": "{hours} jam lalu: {status}",
+  "Checked from outside every 2 minutes": "Diperiksa dari luar setiap 2 menit"
 }

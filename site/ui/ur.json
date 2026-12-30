@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "",
   "Tell us here": "",
   "Complete": "",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": ""
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "",
+  "Database": "ڈیٹا بیس",
+  "Resource packs": "ریسورس پیک",
+  "App and website": "ایپ اور ویب سائٹ",
+  "Server list and pinging": "سرور فہرست اور پنگ",
+  "Joining from console": "کنسول سے شامل ہونا",
+  "{value}% uptime": "{value}% اپ ٹائم",
+  "{hours} hours ago: {status}": "{hours} گھنٹے پہلے: {status}",
+  "Checked from outside every 2 minutes": "ہر 2 منٹ بعد باہر سے جانچا جاتا ہے"
 }

@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "",
   "Tell us here": "",
   "Complete": "",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": ""
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "",
+  "Database": "डेटाबेस",
+  "Resource packs": "रिसोर्स पैक",
+  "App and website": "ऐप और वेबसाइट",
+  "Server list and pinging": "सर्वर सूची और पिंग",
+  "Joining from console": "कंसोल से जुड़ना",
+  "{value}% uptime": "{value}% अपटाइम",
+  "{hours} hours ago: {status}": "{hours} घंटे पहले: {status}",
+  "Checked from outside every 2 minutes": "हर 2 मिनट में बाहर से जाँचा जाता है"
 }

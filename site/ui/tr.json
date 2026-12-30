@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "",
   "Tell us here": "",
   "Complete": "",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": ""
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "",
+  "Database": "Veritabanı",
+  "Resource packs": "Kaynak paketleri",
+  "App and website": "Uygulama ve web sitesi",
+  "Server list and pinging": "Sunucu listesi ve ping",
+  "Joining from console": "Konsoldan katılma",
+  "{value}% uptime": "%{value} çalışma süresi",
+  "{hours} hours ago: {status}": "{hours} saat önce: {status}",
+  "Checked from outside every 2 minutes": "Her 2 dakikada bir dışarıdan kontrol edilir"
 }

@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "",
   "Tell us here": "",
   "Complete": "",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": ""
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "",
+  "Database": "数据库",
+  "Resource packs": "资源包",
+  "App and website": "应用和网站",
+  "Server list and pinging": "服务器列表和延迟检测",
+  "Joining from console": "从主机加入",
+  "{value}% uptime": "{value}% 在线率",
+  "{hours} hours ago: {status}": "{hours} 小时前：{status}",
+  "Checked from outside every 2 minutes": "每 2 分钟从外部检查一次"
 }

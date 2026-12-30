@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "",
   "Tell us here": "",
   "Complete": "",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": ""
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "",
+  "Database": "データベース",
+  "Resource packs": "リソースパック",
+  "App and website": "アプリとウェブサイト",
+  "Server list and pinging": "サーバーリストとPing",
+  "Joining from console": "コンソールから参加",
+  "{value}% uptime": "稼働率 {value}%",
+  "{hours} hours ago: {status}": "{hours}時間前: {status}",
+  "Checked from outside every 2 minutes": "2分ごとに外部から確認"
 }

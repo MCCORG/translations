@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "Spotted a wrong translation and don't want to use GitHub?",
   "Tell us here": "Tell us here",
   "Complete": "Complete",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "Pick your language. It opens the file on GitHub, where you can edit it and send it to us."
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.",
+  "Database": "Database",
+  "Resource packs": "Resource packs",
+  "App and website": "App and website",
+  "Server list and pinging": "Server list and pinging",
+  "Joining from console": "Joining from console",
+  "{value}% uptime": "{value}% uptime",
+  "{hours} hours ago: {status}": "{hours} hours ago: {status}",
+  "Checked from outside every 2 minutes": "Checked from outside every 2 minutes"
 }

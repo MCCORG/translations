@@ -889,5 +889,13 @@
   "Spotted a wrong translation and don't want to use GitHub?": "",
   "Tell us here": "",
   "Complete": "",
-  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": ""
+  "Pick your language. It opens the file on GitHub, where you can edit it and send it to us.": "",
+  "Database": "Hifadhidata",
+  "Resource packs": "Vifurushi vya rasilimali",
+  "App and website": "Programu na tovuti",
+  "Server list and pinging": "Orodha ya seva na ping",
+  "Joining from console": "Kujiunga kutoka konsoli",
+  "{value}% uptime": "{value}% ya muda hewani",
+  "{hours} hours ago: {status}": "Saa {hours} zilizopita: {status}",
+  "Checked from outside every 2 minutes": "Hukaguliwa kutoka nje kila dakika 2"
 }
