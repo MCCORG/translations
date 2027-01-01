@@ -898,5 +898,6 @@
   "Joining from console": "Konsoldan katılma",
   "{value}% uptime": "%{value} çalışma süresi",
   "{hours} hours ago: {status}": "{hours} saat önce: {status}",
-  "Checked from outside every 2 minutes": "Her 2 dakikada bir dışarıdan kontrol edilir"
+  "Checked from outside every 2 minutes": "Her 2 dakikada bir dışarıdan kontrol edilir",
+  "Claim it for free to see how many players this brings you.": "Ücretsiz sahiplen ve bunun sana kaç oyuncu getirdiğini gör."
 }

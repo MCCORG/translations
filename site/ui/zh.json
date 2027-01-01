@@ -898,5 +898,6 @@
   "Joining from console": "从主机加入",
   "{value}% uptime": "{value}% 在线率",
   "{hours} hours ago: {status}": "{hours} 小时前：{status}",
-  "Checked from outside every 2 minutes": "每 2 分钟从外部检查一次"
+  "Checked from outside every 2 minutes": "每 2 分钟从外部检查一次",
+  "Claim it for free to see how many players this brings you.": "免费认领，看看这能为你带来多少玩家。"
 }

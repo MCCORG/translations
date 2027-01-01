@@ -898,5 +898,6 @@
   "Joining from console": "الانضمام من الكونسول",
   "{value}% uptime": "نسبة التشغيل {value}%",
   "{hours} hours ago: {status}": "قبل {hours} ساعة: {status}",
-  "Checked from outside every 2 minutes": "يُفحص من الخارج كل دقيقتين"
+  "Checked from outside every 2 minutes": "يُفحص من الخارج كل دقيقتين",
+  "Claim it for free to see how many players this brings you.": "اطلبه مجانًا لترى عدد اللاعبين الذين يجلبهم لك هذا."
 }

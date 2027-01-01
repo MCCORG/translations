@@ -898,5 +898,6 @@
   "Joining from console": "कंसोल से जुड़ना",
   "{value}% uptime": "{value}% अपटाइम",
   "{hours} hours ago: {status}": "{hours} घंटे पहले: {status}",
-  "Checked from outside every 2 minutes": "हर 2 मिनट में बाहर से जाँचा जाता है"
+  "Checked from outside every 2 minutes": "हर 2 मिनट में बाहर से जाँचा जाता है",
+  "Claim it for free to see how many players this brings you.": "इसे मुफ़्त में क्लेम करें और देखें कि इससे आपको कितने खिलाड़ी मिलते हैं।"
 }

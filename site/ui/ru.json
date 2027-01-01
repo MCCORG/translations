@@ -898,5 +898,6 @@
   "Joining from console": "Вход с консоли",
   "{value}% uptime": "Доступность {value}%",
   "{hours} hours ago: {status}": "{hours} ч назад: {status}",
-  "Checked from outside every 2 minutes": "Проверка снаружи каждые 2 минуты"
+  "Checked from outside every 2 minutes": "Проверка снаружи каждые 2 минуты",
+  "Claim it for free to see how many players this brings you.": "Подтвердите сервер бесплатно и узнайте, сколько игроков это вам приносит."
 }

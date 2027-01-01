@@ -898,5 +898,6 @@
   "Joining from console": "Unirse desde la consola",
   "{value}% uptime": "{value}% de disponibilidad",
   "{hours} hours ago: {status}": "hace {hours} horas: {status}",
-  "Checked from outside every 2 minutes": "Comprobado desde fuera cada 2 minutos"
+  "Checked from outside every 2 minutes": "Comprobado desde fuera cada 2 minutos",
+  "Claim it for free to see how many players this brings you.": "Reclámalo gratis para ver cuántos jugadores te trae."
 }

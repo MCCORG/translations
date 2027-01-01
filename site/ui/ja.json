@@ -898,5 +898,6 @@
   "Joining from console": "コンソールから参加",
   "{value}% uptime": "稼働率 {value}%",
   "{hours} hours ago: {status}": "{hours}時間前: {status}",
-  "Checked from outside every 2 minutes": "2分ごとに外部から確認"
+  "Checked from outside every 2 minutes": "2分ごとに外部から確認",
+  "Claim it for free to see how many players this brings you.": "無料でクレームすると、これで何人のプレイヤーが来たか確認できます。"
 }
